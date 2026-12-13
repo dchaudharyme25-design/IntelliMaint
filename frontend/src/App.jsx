@@ -144,7 +144,7 @@ function App() {
 
     try {
       const response = await fetch(
-        'http://127.0.0.1:8000/predict',
+        'https://intellimaint-l9ra.onrender.com/predict',
         {
           method: 'POST',
           headers: {
@@ -196,7 +196,7 @@ function App() {
 
     try {
       const response = await fetch(
-        'http://127.0.0.1:8000/explain',
+        'https://intellimaint-l9ra.onrender.com/explain',
         {
           method: 'POST',
           headers: {
@@ -235,7 +235,7 @@ function App() {
 
     try {
       const response = await fetch(
-        'http://127.0.0.1:8000/maintenance/recommendation',
+        'https://intellimaint-l9ra.onrender.com/maintenance/recommendation',
         {
           method: 'POST',
           headers: {
