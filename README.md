@@ -31,18 +31,6 @@ The system combines a Random Forest classification model, Isolation Forest anoma
 - Generate condition-based maintenance recommendations.
 - Provide an interactive web interface for real-time predictions.
 
----
-
-## 🚀 Live Application
-
-**Try IntelliMaint:** [https://intelli-maint.vercel.app](https://intelli-maint.vercel.app)
-
-**Backend API:** [https://intellimaint-l9ra.onrender.com](https://intellimaint-l9ra.onrender.com)
-
-**Swagger API Documentation:** [https://intellimaint-l9ra.onrender.com/docs](https://intellimaint-l9ra.onrender.com/docs)
-
----
-
 ## ✨ Key Features
 
 | Feature                     | Description                                                            |
